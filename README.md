@@ -46,3 +46,9 @@
 
 ## 未来可能添加的功能
 *   更好的可视化（将文字放在节点中）
+
+## 原创声明 / Originality Statement
+
+本项目 SuperMindmap 是由 Nicholas022400701 独立开发的原创作品，首次提交于 2025 年 8 月。
+
+与 [safishamsi/graphify](https://github.com/safishamsi/graphify/) 的区别：两者是完全不同的项目，无论是目的、架构还是代码实现上均无任何相同之处。详细对比分析见 [COMPARISON.md](./COMPARISON.md)。
